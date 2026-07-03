@@ -11,24 +11,24 @@ public class NumberGame {
         int attempts = 0;
 
         System.out.println("=== Number Guessing Game ===");
-        System.out.println("Maine 1 se 100 ke beech ek number socha hai.");
-        System.out.println("Guess karo! 🧠");
+        System.out.println("I have selected a number between 1 and 100.");
+        System.out.println("Take a guess! 🧠");
 
         while (userGuess != numberToGuess) {
-            System.out.print("Tera guess: ");
+            System.out.print("Enter your guess: ");
             userGuess = sc.nextInt();
             attempts++;
 
             if (userGuess < numberToGuess) {
-                System.out.println("Galat! Mera number usse bada hai 📈");
+                System.out.println("Too low! The number is higher 📈");
             } 
             else if (userGuess > numberToGuess) {
-                System.out.println("Galat! Mera number usse chhota hai 📉");
+                System.out.println("To high ! The number is lower📉");
             }
         }
         
-        System.out.println("Sahi pakde! 🎉 Number tha: " + numberToGuess);
-        System.out.println("Tu " + attempts + " attempts mein jeet gayi!");
+        System.out.println("correct! 🎉 The number was: " + numberToGuess);
+        System.out.println("You took " + attempts + " attempts to guess it!");
         sc.close();
     }
 }
